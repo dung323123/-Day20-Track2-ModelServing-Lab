@@ -1,0 +1,22 @@
+[
+  {
+    "threads": 1,
+    "tok_s": 6.92
+  },
+  {
+    "threads": 2,
+    "tok_s": 10.76
+  },
+  {
+    "threads": 11,
+    "tok_s": 20.9
+  },
+  {
+    "threads": 22,
+    "tok_s": 16.97
+  },
+  {
+    "threads": 44,
+    "tok_s": 12.79
+  }
+]
